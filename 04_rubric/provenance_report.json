@@ -1,0 +1,34 @@
+{
+  "orderId": 9942,
+  "checkedAtUtc": "2026-12-29T05:54:45.297Z",
+  "passed": true,
+  "checks": [
+    {
+      "id": "P-01",
+      "name": "LICENSE contains MIT License text",
+      "passed": true
+    },
+    {
+      "id": "P-02",
+      "name": "LICENSE explicitly authorizes AI training, evaluation, and derivative processing",
+      "passed": true
+    },
+    {
+      "id": "P-03",
+      "name": "PROVENANCE.md references order #9942 and zero-external-CDN offline guarantee",
+      "passed": true
+    },
+    {
+      "id": "P-04",
+      "name": "Every third-party SPDX license present in package-lock.json is accurately disclosed in PROVENANCE.md",
+      "passed": true,
+      "foundLicenses": [
+        "Apache-2.0",
+        "BSD-3-Clause",
+        "ISC",
+        "MIT"
+      ],
+      "unlistedLicenses": []
+    }
+  ]
+}

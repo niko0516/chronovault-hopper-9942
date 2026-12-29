@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" width="1440" height="820">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="solarGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="lunarGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="820" fill="url(#bgGrad)"/>
+  <text x="40" y="42" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">ChronoVault Hopper (#9942) — Desktop (1440x900) &amp; Mobile (390x844) Dual-Phase Wireframe</text>
+  <text x="40" y="66" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="13">Solar Phase #F59E0B (Solid) vs Lunar Phase #06B6D4 (Ghost/Solid Toggle) | Grid: 24x14 @ 40px (960x560) | Fixed 60Hz</text>
+
+  <!-- Desktop Panel -->
+  <g transform="translate(40, 92)">
+    <rect width="930" height="680" rx="14" fill="#0B1220" stroke="#334155" stroke-width="2"/>
+    <text x="18" y="28" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="13" font-weight="700">DESKTOP LAYOUT (1440x900) — Zero Horizontal/Vertical Overflow</text>
+
+    <!-- HUD Bar -->
+    <rect x="20" y="42" width="890" height="54" rx="10" fill="#111C30" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="36" y="74" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">CHRONOVAULT HOPPER</text>
+    <rect x="242" y="54" width="118" height="30" rx="6" fill="#451A03" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="258" y="74" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="13" font-weight="700">PHASE: SOLAR</text>
+    <text x="386" y="74" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="13">LVL 1/3 | SHARDS 2/3 | DEATHS 0 | 00:08.42</text>
+
+    <!-- Canvas Stage -->
+    <rect x="20" y="108" width="890" height="500" rx="10" fill="#070D1A" stroke="#334155" stroke-width="1.5"/>
+    <!-- Decorative Chrono Ring -->
+    <circle cx="465" cy="330" r="145" fill="none" stroke="#1E293B" stroke-width="2" stroke-dasharray="10 8"/>
+    <circle cx="465" cy="330" r="100" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+    <!-- Neutral Platforms -->
+    <rect x="44" y="520" width="210" height="36" rx="4" fill="#334155" stroke="#64748B" stroke-width="1.5"/>
+    <rect x="640" y="520" width="240" height="36" rx="4" fill="#334155" stroke="#64748B" stroke-width="1.5"/>
+    <!-- Wall Jump Shaft -->
+    <rect x="570" y="230" width="32" height="240" rx="4" fill="#334155" stroke="#64748B" stroke-width="1.5"/>
+    <rect x="440" y="200" width="32" height="220" rx="4" fill="#334155" stroke="#64748B" stroke-width="1.5"/>
+
+    <!-- Solar Solid Platform -->
+    <rect x="280" y="455" width="130" height="28" rx="4" fill="url(#solarGrad)" fill-opacity="0.28" stroke="#F59E0B" stroke-width="2"/>
+    <text x="294" y="474" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="11" font-weight="700">SOLAR SOLID</text>
+
+    <!-- Lunar Ghost Platform -->
+    <rect x="425" y="410" width="125" height="28" rx="4" fill="#06B6D4" fill-opacity="0.08" stroke="#06B6D4" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="438" y="429" fill="#67E8F9" font-family="ui-monospace, monospace" font-size="11">LUNAR GHOST</text>
+
+    <!-- Solar Active Laser -->
+    <line x1="690" y1="220" x2="690" y2="516" stroke="#F59E0B" stroke-width="4"/>
+    <text x="702" y="340" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="11">SOLAR LASER</text>
+    <text x="702" y="356" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">(Lethal in Solar)</text>
+
+    <!-- Player & Jump Arc -->
+    <rect x="135" y="484" width="24" height="34" rx="5" fill="#F8FAFC" stroke="#F59E0B" stroke-width="2"/>
+    <path d="M 150 480 Q 230 390 315 450" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M 555 410 Q 500 350 475 310 Q 525 265 568 240" fill="none" stroke="#A78BFA" stroke-width="2" stroke-dasharray="4 4"/>
+    <text x="480" y="295" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="11">WALL JUMP</text>
+
+    <!-- Crystal Shard & Goal Portal -->
+    <polygon points="345,416 355,430 345,444 335,430" fill="#38BDF8" stroke="#E0F2FE" stroke-width="1.5"/>
+    <circle cx="820" cy="480" r="24" fill="#10B981" fill-opacity="0.22" stroke="#34D399" stroke-width="2.5"/>
+    <text x="795" y="446" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">EXIT GATE</text>
+
+    <!-- Control Bar -->
+    <rect x="20" y="618" width="890" height="46" rx="10" fill="#111C30" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="36" y="646" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="12">[L1] [L2] [L3]   [Replay Demo] [Pause P] [Restart R] [Audio]   Keys: A/D Move | W/Space Jump | Shift/J Phase</text>
+  </g>
+
+  <!-- Mobile Panel -->
+  <g transform="translate(1010, 92)">
+    <rect width="390" height="680" rx="22" fill="#0B1220" stroke="#334155" stroke-width="2"/>
+    <text x="20" y="30" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="13" font-weight="700">MOBILE LAYOUT (390x844)</text>
+
+    <!-- Compact Mobile HUD -->
+    <rect x="16" y="44" width="358" height="64" rx="10" fill="#111C30" stroke="#1E293B"/>
+    <text x="28" y="68" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">CHRONOVAULT  LVL 1/3</text>
+    <text x="256" y="68" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="12" font-weight="700">SOLAR</text>
+    <text x="28" y="94" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">SHARDS 2/3  |  DEATHS 0  |  00:08.42</text>
+
+    <!-- Mobile Stage -->
+    <rect x="16" y="122" width="358" height="212" rx="10" fill="#070D1A" stroke="#334155"/>
+    <rect x="34" y="294" width="90" height="18" fill="#334155"/>
+    <rect x="148" y="264" width="84" height="16" fill="#F59E0B" fill-opacity="0.35" stroke="#F59E0B"/>
+    <rect x="254" y="236" width="94" height="16" fill="#06B6D4" fill-opacity="0.1" stroke="#06B6D4" stroke-dasharray="4 3"/>
+    <rect x="74" y="274" width="14" height="20" rx="3" fill="#F8FAFC"/>
+    <circle cx="322" cy="214" r="14" fill="#10B981" fill-opacity="0.25" stroke="#34D399" stroke-width="2"/>
+
+    <!-- Mobile Action Row -->
+    <rect x="16" y="348" width="358" height="44" rx="8" fill="#111C30" stroke="#1E293B"/>
+    <text x="30" y="375" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="12">[1] [2] [3]  [Replay]  [Pause]  [Reset]</text>
+
+    <!-- Mobile Touch Pad -->
+    <rect x="16" y="410" width="358" height="248" rx="14" fill="#0F172A" stroke="#1E293B"/>
+    <text x="32" y="436" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">VIRTUAL TOUCH CONTROLS (Pointer Events)</text>
+    <rect x="28" y="470" width="76" height="76" rx="14" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+    <text x="58" y="516" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="24" font-weight="700">◀</text>
+    <rect x="116" y="470" width="76" height="76" rx="14" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+    <text x="146" y="516" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="24" font-weight="700">▶</text>
+
+    <rect x="214" y="458" width="148" height="62" rx="14" fill="#164E63" stroke="#06B6D4" stroke-width="2"/>
+    <text x="255" y="495" fill="#67E8F9" font-family="ui-monospace, monospace" font-size="15" font-weight="700">PHASE</text>
+
+    <rect x="214" y="534" width="148" height="74" rx="14" fill="#451A03" stroke="#F59E0B" stroke-width="2"/>
+    <text x="260" y="578" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="16" font-weight="700">JUMP</text>
+  </g>
+</svg>

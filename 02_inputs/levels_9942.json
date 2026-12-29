@@ -1,0 +1,793 @@
+{
+  "orderId": 9942,
+  "seed": 9942,
+  "tileLegend": {
+    ".": "Empty air",
+    "#": "Permanent solid masonry block",
+    "S": "Solar phase block (solid in Solar, ghost pass-through in Lunar)",
+    "L": "Lunar phase block (solid in Lunar, ghost pass-through in Solar)",
+    "^": "Permanent spike hazard (lethal in both phases)",
+    "A": "Solar phase laser beam (lethal in Solar, inactive safe beam in Lunar)",
+    "B": "Lunar phase laser beam (lethal in Lunar, inactive safe beam in Solar)",
+    "P": "Player spawn point",
+    "C": "Chrono Shard collectible",
+    "G": "Exit Portal goal"
+  },
+  "levels": [
+    {
+      "id": 1,
+      "code": "L1",
+      "name": "Dawn Meridian",
+      "subtitle": "Solar/Lunar Phase Bridge & First Laser Crossing",
+      "initialPhase": "solar",
+      "parTicks": 270,
+      "grid": [
+        "########################",
+        "#......................#",
+        "#......................#",
+        "#......................#",
+        "#...................C.G#",
+        "#..................#####",
+        "#..............LLL.....#",
+        "#..........C.A.........#",
+        "#.........SSSA.........#",
+        "#.....C......A.........#",
+        "#....###.....A.........#",
+        "#.P..........A.........#",
+        "####..^^^^^^^####..^^^^#",
+        "########################"
+      ],
+      "goldenReplay": [
+        {
+          "ticks": 12,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "jump": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 19,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 7,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 4,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "right": true
+        },
+        {
+          "ticks": 12,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "jump": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "right": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 6,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 4,
+          "jump": true
+        },
+        {
+          "ticks": 8,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "jump": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 19,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 8,
+          "right": true
+        },
+        {
+          "ticks": 8,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 44,
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "code": "L2",
+      "name": "Eclipse Shaft",
+      "subtitle": "Wall-Slide & Wall-Jump Chimney with Mid-Air Phase Flip",
+      "initialPhase": "solar",
+      "parTicks": 480,
+      "grid": [
+        "########################",
+        "#......................#",
+        "#..............C.....G.#",
+        "#.............####..####",
+        "#......#....A..........#",
+        "#......#....A..LLL.....#",
+        "#......#.C..#..........#",
+        "#......#....#..........#",
+        "#......#..C.#..........#",
+        "#......#....#..........#",
+        "#...........#..........#",
+        "#.P.........#..........#",
+        "#####..^#####...^^^^^^^#",
+        "########################"
+      ],
+      "goldenReplay": [
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 16,
+          "right": true
+        },
+        {
+          "ticks": 12,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 12,
+          "right": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "jump": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "jump": true
+        },
+        {
+          "ticks": 12,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 4,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 8,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 7,
+          "right": true
+        },
+        {
+          "ticks": 1,
+          "jump": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "jump": true
+        },
+        {
+          "ticks": 12,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "left": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "left": true
+        },
+        {
+          "ticks": 4
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 4,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 16,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "right": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 7,
+          "right": true
+        },
+        {
+          "ticks": 12,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 4
+        },
+        {
+          "ticks": 1,
+          "left": true,
+          "jump": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 7,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 16,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 24,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "right": true
+        },
+        {
+          "ticks": 8,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "jump": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "left": true
+        },
+        {
+          "ticks": 7,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 23,
+          "left": true
+        },
+        {
+          "ticks": 4
+        },
+        {
+          "ticks": 32,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 13,
+          "right": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "code": "L3",
+      "name": "Chrono Citadel",
+      "subtitle": "Dual-Phase S-Loop, Laser Gauntlet & Summit Wall-Kick",
+      "initialPhase": "solar",
+      "parTicks": 510,
+      "grid": [
+        "########################",
+        "#.........B....A.......#",
+        "#.G..C....B....A.......#",
+        "#####..SSS..LLL..####..#",
+        "#................#.....#",
+        "#................#...C.#",
+        "#......................#",
+        "#...................####",
+        "#..............SSS.....#",
+        "#..........C...........#",
+        "#.....SSS.LLL..........#",
+        "#.P......A.............#",
+        "#####.^^A^^^^^..^^^^^^^#",
+        "########################"
+      ],
+      "goldenReplay": [
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 15,
+          "right": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "right": true
+        },
+        {
+          "ticks": 8,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "jump": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 7,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "right": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 15,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 8,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 8,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 7,
+          "right": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "jump": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 23,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "right": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 11,
+          "right": true
+        },
+        {
+          "ticks": 4
+        },
+        {
+          "ticks": 1,
+          "left": true,
+          "jump": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 7,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 16,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 5,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 1,
+          "left": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "left": true
+        },
+        {
+          "ticks": 4,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "jump": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 8,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 8,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 4,
+          "right": true
+        },
+        {
+          "ticks": 48,
+          "left": true
+        },
+        {
+          "ticks": 4,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "left": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 35,
+          "left": true
+        },
+        {
+          "ticks": 4,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 1,
+          "left": true,
+          "jump": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 40,
+          "left": true
+        },
+        {
+          "ticks": 4,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "left": true
+        },
+        {
+          "ticks": 1,
+          "left": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "left": true
+        },
+        {
+          "ticks": 4,
+          "right": true,
+          "jump": true
+        },
+        {
+          "ticks": 1,
+          "right": true,
+          "phaseToggle": true
+        },
+        {
+          "ticks": 3,
+          "right": true
+        },
+        {
+          "ticks": 4,
+          "left": true,
+          "jump": true
+        },
+        {
+          "ticks": 8,
+          "right": true
+        },
+        {
+          "ticks": 24,
+          "left": true
+        }
+      ]
+    }
+  ]
+}

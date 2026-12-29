@@ -1,0 +1,33 @@
+{
+  "orderId": 9942,
+  "title": "ChronoVault Hopper — Dual-Phase Precision Platformer (Order #9942)",
+  "scoringRule": "All 24 binary (pass/fail) criteria must pass with zero console/page errors.",
+  "criteria": [
+    { "id": "V-01", "category": "visual", "description": "Application loads offline from local dist bundle with HTTP 200 and zero external CDN requests." },
+    { "id": "V-02", "category": "visual", "description": "Zero browser console errors and zero uncaught page errors across desktop and mobile sessions." },
+    { "id": "V-03", "category": "visual", "description": "Desktop viewport (1440x900) renders HUD, canvas, and control bar with zero horizontal overflow." },
+    { "id": "V-04", "category": "visual", "description": "Canvas renders non-blank rich pixel variance (distinct dark backdrop, tiles, shards, player, goal)." },
+    { "id": "V-05", "category": "visual", "description": "Solar (#F59E0B) and Lunar (#06B6D4) phase switch produces visually distinct HUD badge and canvas pixel state." },
+    { "id": "V-06", "category": "visual", "description": "Mobile viewport (390x844) renders compact HUD, canvas, and virtual touchpad with zero horizontal overflow." },
+    { "id": "V-07", "category": "visual", "description": "HUD metrics use tabular monospace alignment with clearly legible SHARDS, DEATHS, and TIME readouts." },
+    { "id": "V-08", "category": "visual", "description": "Level cleared overlay renders crisp summary banner on stage completion." },
+
+    { "id": "F-01", "category": "functional", "description": "Keyboard movement (KeyD/Space) moves player right and triggers upward jump velocity." },
+    { "id": "F-02", "category": "functional", "description": "Phase toggle shortcut (ShiftLeft / KeyJ) switches between SOLAR and LUNAR states and increments toggle count." },
+    { "id": "F-03", "category": "functional", "description": "Pause toggle (Pause button / KeyP) freezes simulation tick and updates button text to Resume." },
+    { "id": "F-04", "category": "functional", "description": "Restart action (Restart button / KeyR) resets tick to 0, restores spawn position, and resets initial phase." },
+    { "id": "F-05", "category": "functional", "description": "Level switcher tabs (L1/L2/L3) cleanly load all three stages with distinct layouts and 3 shards each." },
+    { "id": "F-06", "category": "functional", "description": "Replay Demo button launches deterministic goldenReplay playback and reaches CLEARED status in browser." },
+    { "id": "F-07", "category": "functional", "description": "Audio mute button toggles procedural WebAudio synthesizer state (Audio: ON <-> Audio: OFF) with zero error." },
+    { "id": "F-08", "category": "functional", "description": "Mobile virtual touchpad buttons (Left/Right/Phase/Jump) respond to pointer events in 390x844 viewport." },
+
+    { "id": "Q-01", "category": "quantitative", "description": "Fixed 60Hz simulation produces bit-identical state signatures across repeated deterministic runs (zero drift)." },
+    { "id": "Q-02", "category": "quantitative", "description": "Coyote Time succeeds on the exact 6th airborne tick and cleanly rejects jump on the 7th airborne tick." },
+    { "id": "Q-03", "category": "quantitative", "description": "Jump Buffer pressed 7 ticks prior to landing automatically triggers jump on the exact touchdown tick, and expires at 8 ticks prior." },
+    { "id": "Q-04", "category": "quantitative", "description": "Variable jump cut yields short-tap jump apex < 65% of full-hold jump apex (~97px)." },
+    { "id": "Q-05", "category": "quantitative", "description": "Wall slide clamps downward velocity <= 135 px/s and left/right wall jumps produce exact opposite vx (+/-290 px/s)." },
+    { "id": "Q-06", "category": "quantitative", "description": "Toggling phase while overlapping a ghost block triggers phase-crush respawn (deaths +1, finite spawn coords, no stuck state)." },
+    { "id": "Q-07", "category": "quantitative", "description": "All 3 levels (L1/L2/L3) goldenReplay sequences clear with 0 deaths and 3/3 shards collected deterministically." },
+    { "id": "Q-08", "category": "quantitative", "description": "All 22 physics unit tests pass (22/22) including max-fall anti-tunneling, phase lasers, abyss guard, and zero NaN coordinates." }
+  ]
+}

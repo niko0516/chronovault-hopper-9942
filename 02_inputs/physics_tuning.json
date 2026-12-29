@@ -1,0 +1,49 @@
+{
+  "orderId": 9942,
+  "seed": 9942,
+  "grid": {
+    "tileSize": 40,
+    "cols": 24,
+    "rows": 14,
+    "canvasWidth": 960,
+    "canvasHeight": 560
+  },
+  "player": {
+    "width": 24,
+    "height": 34
+  },
+  "simulation": {
+    "fixedHz": 60,
+    "dt": 0.016666666666666666,
+    "maxFrameDeltaSec": 0.1
+  },
+  "movement": {
+    "maxRunSpeed": 270,
+    "groundAccel": 2400,
+    "groundDecel": 2700,
+    "airAccel": 1650,
+    "airDecel": 900
+  },
+  "jumping": {
+    "gravity": 1560,
+    "jumpVelocity": -550,
+    "jumpCutMultiplier": 0.5,
+    "maxFallSpeed": 660,
+    "coyoteTicks": 6,
+    "coyoteMs": 100,
+    "jumpBufferTicks": 7,
+    "jumpBufferMs": 116.7
+  },
+  "wall": {
+    "wallSlideMaxSpeed": 135,
+    "wallJumpVx": 290,
+    "wallJumpVy": -530,
+    "wallJumpLockTicks": 8
+  },
+  "phase": {
+    "modes": ["solar", "lunar"],
+    "phaseCooldownTicks": 4,
+    "solarColor": "#F59E0B",
+    "lunarColor": "#06B6D4"
+  }
+}
